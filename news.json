@@ -1,7 +1,336 @@
 {
-  "updatedAt": "2026-11-29T07:21:45+08:00",
-  "total": 52,
+  "updatedAt": "2026-11-29T13:30:03+08:00",
+  "total": 70,
   "news": [
+    {
+      "title": "历时20个月湘财并购大智慧终止，“券商 + 金融科技”重组折戟",
+      "url": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkakpuk8698346.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T13:23:00+08:00"
+    },
+    {
+      "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
+      "url": "https://www.tmtpost.com/8219944.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T13:15:30+08:00"
+    },
+    {
+      "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
+      "url": "https://www.tmtpost.com/8221620.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T13:15:15+08:00"
+    },
+    {
+      "title": "2026中美创投：狂热与冷酷",
+      "url": "https://www.tmtpost.com/8221624.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T13:14:53+08:00"
+    },
+    {
+      "title": "张朝阳：庆幸搜狐没做大模型，“这个钱是烧不完的”，此前称投入大没资源做",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakpuk4238502.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T12:46:24+08:00"
+    },
+    {
+      "title": "谷歌暂停比利时AI数据中心“违规施工”",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakpup3829149.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-11-29T12:16:00+08:00"
+    },
+    {
+      "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
+      "url": "https://www.tmtpost.com/8221763.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:13:11+08:00"
+    },
+    {
+      "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+      "url": "https://www.tmtpost.com/8221788.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:13:09+08:00"
+    },
+    {
+      "title": "全球半导体TOP10，Q3纷争开始",
+      "url": "https://www.tmtpost.com/8221756.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:10:29+08:00"
+    },
+    {
+      "title": "昔日千亿房企，集体打响“1元保壳战”",
+      "url": "https://www.tmtpost.com/8220584.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:09:30+08:00"
+    },
+    {
+      "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+      "url": "https://www.tmtpost.com/8221633.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:09:29+08:00"
+    },
+    {
+      "title": "美团，画地为牢？",
+      "url": "https://www.tmtpost.com/8221641.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:09:28+08:00"
+    },
+    {
+      "title": "估值6.5亿，砸钱开线下大店，馥郁满铺能成为下一个伊索吗？",
+      "url": "https://www.tmtpost.com/8221648.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:09:25+08:00"
+    },
+    {
+      "title": "阿富汗女性，连拥有一个名字都要抗争",
+      "url": "https://www.tmtpost.com/8221669.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:09:22+08:00"
+    },
+    {
+      "title": "最会拍肥皂剧的拉美，被土耳其剧抄了后院",
+      "url": "https://www.tmtpost.com/8221681.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:09:21+08:00"
+    },
+    {
+      "title": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+      "url": "https://www.tmtpost.com/8220872.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T12:09:19+08:00"
+    },
+    {
+      "title": "财务造假！两家A股公司被罚",
+      "url": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkakpuk8664946.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T12:04:13+08:00"
+    },
+    {
+      "title": "市场波动影响持有体验，券商财富管理如何回应？",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakpuk8656255.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T11:47:45+08:00"
+    },
+    {
+      "title": "A股，利好！重要调整，明天实施！",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakpur0590246.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T11:47:45+08:00"
+    },
+    {
+      "title": "中天金融，重组新进展！",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakpur0590221.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T11:47:45+08:00"
+    },
+    {
+      "title": "袁记水饺IPO：饺子是面子，供应链才是里子",
+      "url": "https://www.tmtpost.com/8221663.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T11:42:35+08:00"
+    },
+    {
+      "title": "电商三巨头交出三季报：阿里拼生态、京东拼履约、拼多多拼供给",
+      "url": "https://www.tmtpost.com/8221627.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T11:42:33+08:00"
+    },
+    {
+      "title": "马云芯事",
+      "url": "https://www.tmtpost.com/8221691.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T11:42:30+08:00"
+    },
+    {
+      "title": "理想单季业绩回暖，李想却踩下换代改款“刹车”",
+      "url": "https://www.tmtpost.com/8221584.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T11:42:28+08:00"
+    },
+    {
+      "title": "不做自营就出局，中国零售的集体转身",
+      "url": "https://www.tmtpost.com/8221603.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-11-29T11:42:21+08:00"
+    },
+    {
+      "title": "科学家与企业家深度对接会——算力专场在沪举行",
+      "url": "https://finance.sina.com.cn/stock/csjzbj/2026-11-29/doc-inkakint0695944.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T11:15:01+08:00"
+    },
+    {
+      "title": "前OpenAI研究员看好Anthropic成最赚钱公司 预测大量“天外黄金”将冲击金价",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakinf0023987.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-11-29T10:59:03+08:00"
+    },
+    {
+      "title": "从暴涨到“腰斩”，韩国股市散户发财梦碎",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn8748453.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T10:29:00+08:00"
+    },
+    {
+      "title": "湘财股份换股吸收合并大智慧，突然终止",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinh6784520.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T10:25:51+08:00"
+    },
+    {
+      "title": "603228，加码投资高端PCB",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinh6783443.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T10:25:51+08:00"
+    },
+    {
+      "title": "688121，退市！",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn4284751.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T10:03:27+08:00"
+    },
+    {
+      "title": "国信策略：跨年行情正在开启",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakinn8731109.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T10:00:00+08:00"
+    },
+    {
+      "title": "002717，终止上市！",
+      "url": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkakinn4279666.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T09:56:38+08:00"
+    },
+    {
+      "title": "霍尔木兹海峡，突传大消息！伊朗：击落！",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakine9969850.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T09:30:51+08:00"
+    },
+    {
+      "title": "三星明年1月推出首款自研人形机器人 计划先在自有生产基地投用",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakine9968491.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-11-29T09:30:09+08:00"
+    },
+    {
+      "title": "韩国金融机构周日磋商股市稳定基金细则 规模有望扩至20万亿韩元",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6873749.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-11-29T09:26:43+08:00"
+    },
+    {
+      "title": "增量资金来了！A股重要调整，明起实施",
+      "url": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkakceq8828566.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T09:00:21+08:00"
+    },
+    {
+      "title": "昔日文旅巨头002717，退市",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakcei0068513.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T08:37:40+08:00"
+    },
+    {
+      "title": "特朗普家族旗下加密货币WLFI一日腰斩 甩锅币安自动平仓",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakceq8813866.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-11-29T08:37:11+08:00"
+    },
+    {
+      "title": "九阳暴涨300%背后，是一出荒诞的炒股闹剧",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakine9985871.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T08:20:00+08:00"
+    },
+    {
+      "title": "年内涨幅曾达116% 韩国综指暴涨暴跌令基金经理选择观望",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6828263.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-11-29T08:17:27+08:00"
+    },
+    {
+      "title": "武大建校133年：走出15位百亿私募大佬，不止蒋锦志、朱晓康！",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakcei0046399.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T08:00:00+08:00"
+    },
+    {
+      "title": "603893，端侧AI龙头，节后6个涨停！最新机构扎堆调研股揭秘",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakcek6812074.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T07:40:00+08:00"
+    },
+    {
+      "title": "机构：今年全球内存市场规模接近一万亿美元 一年增至4.2倍",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcei0033239.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-11-29T07:39:30+08:00"
+    },
+    {
+      "title": "冯骥8000字长文刷屏：数学AI解、游戏AI做，内容产业腰部生存更难了",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakceq8784862.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T07:34:57+08:00"
+    },
+    {
+      "title": "“慌”还是“不慌”",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakpur0609775.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T07:32:25+08:00"
+    },
+    {
+      "title": "大涨特涨！A股大反攻，如何在投资中“抢占先机”？",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakcek6801853.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-11-29T07:22:01+08:00"
+    },
     {
       "title": "伊朗：三艘油轮关闭导航闯入禁区 其中一艘在霍尔木兹海峡以东触雷起火",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkaiwwn6894444.shtml",
@@ -59,20 +388,6 @@
       "pubDate": "2026-11-28T23:09:52+08:00"
     },
     {
-      "title": "国常会定调后，资本市场持续回暖有望获支撑",
-      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-28/doc-inkaiwws8902878.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-11-28T22:16:07+08:00"
-    },
-    {
-      "title": "突发！伊朗下令取消军事限制，放话“把美国赶出去”",
-      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-28/doc-inkakceq8772878.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-11-28T22:09:31+08:00"
-    },
-    {
       "title": "Adobe Analytics：美国“黑色星期五”在线购物额达131亿美元",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahzsw7216810.shtml",
       "source": "新浪综合",
@@ -87,13 +402,6 @@
       "pubDate": "2026-11-28T21:45:54+08:00"
     },
     {
-      "title": "美团每年砸百亿做AI，王兴不想只做外卖生意",
-      "url": "https://www.tmtpost.com/8220970.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T21:14:51+08:00"
-    },
-    {
       "title": "超万亿资金，流向了哪里？",
       "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahzta9211828.shtml",
       "source": "新浪综合",
@@ -101,81 +409,11 @@
       "pubDate": "2026-11-28T21:03:58+08:00"
     },
     {
-      "title": "美团Q3扭亏：利润回来了，但“边界”问题没有",
-      "url": "https://www.tmtpost.com/8220533.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:59:21+08:00"
-    },
-    {
       "title": "国常会释放多重信号，券商首席解读来了",
       "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahzta9207941.shtml",
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-11-28T20:58:18+08:00"
-    },
-    {
-      "title": "资本泡沫破了，AI应用与中国公司的机会就来了",
-      "url": "https://www.tmtpost.com/8221264.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:55:15+08:00"
-    },
-    {
-      "title": "每日优鲜消失后，我在小象超市买不到“对味”",
-      "url": "https://www.tmtpost.com/8220757.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:55:05+08:00"
-    },
-    {
-      "title": "有人进门就点名宁德时代，有人甩出5亿欧元清单，309家海外采购团挤爆深圳",
-      "url": "https://www.tmtpost.com/8221377.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:40:28+08:00"
-    },
-    {
-      "title": "AI短剧，正把游戏踹下吸金王座",
-      "url": "https://www.tmtpost.com/8221355.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:40:24+08:00"
-    },
-    {
-      "title": "家电卖场为“讨好”AI，正在到处“表演”科技生活",
-      "url": "https://www.tmtpost.com/8221334.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:40:17+08:00"
-    },
-    {
-      "title": "7-ELEVEn退出柬埔寨",
-      "url": "https://www.tmtpost.com/8220893.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:40:08+08:00"
-    },
-    {
-      "title": "贵州茅台拟分红320亿，万亿酒王价值生变",
-      "url": "https://www.tmtpost.com/8220988.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:40:02+08:00"
-    },
-    {
-      "title": "梁文锋“量化”聊天",
-      "url": "https://www.tmtpost.com/8221306.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:39:56+08:00"
-    },
-    {
-      "title": "小红书，没有大门的AI游乐场",
-      "url": "https://www.tmtpost.com/8221347.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:39:51+08:00"
     },
     {
       "title": "印度考虑设立一个针对IPO前股票的交易平台，以遏制“灰市交易”",
@@ -197,20 +435,6 @@
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-11-28T20:06:11+08:00"
-    },
-    {
-      "title": "何小鹏的物理AI野心，已经超出了汽车行业",
-      "url": "https://www.tmtpost.com/8221505.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T20:04:04+08:00"
-    },
-    {
-      "title": "A股“股王”红包加码，贵州茅台拟中期分红320亿元",
-      "url": "https://www.tmtpost.com/8221527.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T19:59:19+08:00"
     },
     {
       "title": "美伊冲突，大消息！伊朗最高领袖下达指示",
@@ -255,13 +479,6 @@
       "pubDate": "2026-11-28T19:12:33+08:00"
     },
     {
-      "title": "2026年11月28日国内生猪价格",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-28/doc-inkahvme9291751.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-11-28T19:04:37+08:00"
-    },
-    {
       "title": "乐乐茶新价格体系上线，官宣全线产品调价30%",
       "url": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahvkx0488259.shtml",
       "source": "新浪综合",
@@ -274,97 +491,6 @@
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-11-28T18:57:00+08:00"
-    },
-    {
-      "title": "四川省省长施小琳、国家数据局局长刘烈宏，共同为这一平台揭牌",
-      "url": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahvme9279568.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-11-28T18:44:27+08:00"
-    },
-    {
-      "title": "多平台已下架“纸质短剧”，法律人士：仍处于监管灰色地带",
-      "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvme4829895.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-11-28T18:41:00+08:00"
-    },
-    {
-      "title": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
-      "url": "https://www.tmtpost.com/8221485.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T18:37:58+08:00"
-    },
-    {
-      "title": "历时20个月宣告终止！湘财股份撤回吸收合并大智慧申请",
-      "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvme4827348.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-11-28T18:36:00+08:00"
-    },
-    {
-      "title": "挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahvme4819143.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-11-28T18:20:18+08:00"
-    },
-    {
-      "title": "重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年",
-      "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvky7241315.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-11-28T18:15:00+08:00"
-    },
-    {
-      "title": "广汽传祺发布星源超级双擎技术，给“不插电”用户补上智能化体验",
-      "url": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahvky7232587.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-11-28T18:01:19+08:00"
-    },
-    {
-      "title": "红果短剧：有机构制作并上传严重违背家庭伦理道德内容，已对其采取限期整改措施",
-      "url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkahvky7233779.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-11-28T17:50:00+08:00"
-    },
-    {
-      "title": "Nvidia Halts AI Server Shipments to Four Southeast Asian Countries",
-      "url": "https://www.tmtpost.com/8221371.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T15:51:04+08:00"
-    },
-    {
-      "title": "蔚来开始用AI改造自己，这笔经济账怎么算？",
-      "url": "https://www.tmtpost.com/8221323.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T13:26:50+08:00"
-    },
-    {
-      "title": "AI服务器卖爆了，但卖服务器的不赚钱了：股价跌一半，市场在清算什么",
-      "url": "https://www.tmtpost.com/8221273.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T11:17:25+08:00"
-    },
-    {
-      "title": "《复联5》要来救市了",
-      "url": "https://www.tmtpost.com/8221005.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T11:03:00+08:00"
-    },
-    {
-      "title": "“争议”总经理上任176天“闪辞”，水井坊6年已换8帅",
-      "url": "https://www.tmtpost.com/8221007.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-11-28T10:58:00+08:00"
     }
   ]
 }

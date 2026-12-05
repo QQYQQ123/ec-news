@@ -1,7 +1,56 @@
 {
-  "updatedAt": "2026-12-05T23:14:46+08:00",
-  "total": 67,
+  "updatedAt": "2026-12-06T05:41:56+08:00",
+  "total": 60,
   "news": [
+    {
+      "title": "美国调查F-16战机在伊朗附近坠毁是否为友军火力所致",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccuuv7833076.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-06T05:40:50+08:00"
+    },
+    {
+      "title": "特斯拉与英特尔磋商AI芯片代工，作为Terafab项目应急方案",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccuuv7830384.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-06T05:31:54+08:00"
+    },
+    {
+      "title": "以军总参谋长立场转变，支持条件有利时美以联合打击伊朗",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccqnx7957194.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-06T05:16:55+08:00"
+    },
+    {
+      "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcckek4543243.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-06T01:43:33+08:00"
+    },
+    {
+      "title": "卡塔尔将延长受损LNG设施的不可抗力期限",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcccwf4504366.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-06T00:31:37+08:00"
+    },
+    {
+      "title": "埃里克·特朗普加入纽约一家专注特殊机会投资的对冲基金",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-05/doc-inkcccxc8106482.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T23:49:33+08:00"
+    },
+    {
+      "title": "马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-05/doc-inkcccxc8100260.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T23:36:16+08:00"
+    },
     {
       "title": "Arini对冲基金11月继续下跌，今年累计跌幅扩大至35%",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxrf8202824.shtml",
@@ -276,55 +325,6 @@
       "pubDate": "2026-12-05T16:01:00+08:00"
     },
     {
-      "title": "三元酸商品报价动态（2026-12-05）",
-      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyp4646526.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T16:01:00+08:00"
-    },
-    {
-      "title": "固体乙酸钠商品报价动态（2026-12-05）",
-      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyp4646493.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T16:01:00+08:00"
-    },
-    {
-      "title": "苯丙三氮唑商品报价动态（2026-12-05）",
-      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyp4646487.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T16:01:00+08:00"
-    },
-    {
-      "title": "土耳其进口硼酸 商品报价动态（2026-12-05）",
-      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831330.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T16:01:00+08:00"
-    },
-    {
-      "title": "己二酸二辛酯（DOA）商品报价动态（2026-12-05）",
-      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831344.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T16:01:00+08:00"
-    },
-    {
-      "title": "氯甲基三氯硅烷商品报价动态（2026-12-05）",
-      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831338.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T16:01:00+08:00"
-    },
-    {
-      "title": "消毒粉商品报价动态（2026-12-05）",
-      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanys8054130.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T16:01:00+08:00"
-    },
-    {
       "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml",
       "source": "新浪综合",
@@ -421,55 +421,6 @@
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-05T07:51:09+08:00"
-    },
-    {
-      "title": "一架F-16战机在伊朗附近坠毁，飞行员由无人艇救起",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrux4818029.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:03:55+08:00"
-    },
-    {
-      "title": "12月5日隔夜要闻：美股三大指数收跌 英伟达重挫8% 油价续挫 铜价回落 比特币大跌",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrux4815003.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:01:02+08:00"
-    },
-    {
-      "title": "大宗商品综述：油价续挫 铜价回落 科技股跌及就业数据疲软 金价涨",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrva8287264.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T06:50:25+08:00"
-    },
-    {
-      "title": "爱沙尼亚警告俄罗斯 称战时可能封锁波罗的海",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrve5062792.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T06:46:21+08:00"
-    },
-    {
-      "title": "特朗普称台积电将对美投资承诺增至3650亿美元",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrvm5137705.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T06:37:43+08:00"
-    },
-    {
-      "title": "12月5日热门中概股多数下跌，台积电跌4.69%，阿里巴巴跌2.15%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5182624.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T06:22:30+08:00"
-    },
-    {
-      "title": "内塔尼亚胡再次呼吁组建联合政府",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmpe8406394.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T06:22:19+08:00"
     }
   ]
 }

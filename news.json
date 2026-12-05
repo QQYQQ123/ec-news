@@ -1,7 +1,406 @@
 {
-  "updatedAt": "2026-12-05T10:13:59+08:00",
-  "total": 59,
+  "updatedAt": "2026-12-05T20:54:37+08:00",
+  "total": 71,
   "news": [
+    {
+      "title": "突尼斯外汇储备降至仅够覆盖86天进口额",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxre1446188.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T20:49:50+08:00"
+    },
+    {
+      "title": "蔡昉：AI时代需重构人力资本模式 寻找人机互补比较优势",
+      "url": "https://finance.sina.com.cn/hy/hyjz/2026-12-05/doc-inkcaxqi4541916.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T20:34:26+08:00"
+    },
+    {
+      "title": "美国驳回因加速问题要求召回220万辆特斯拉汽车的请愿",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxre1436147.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T20:34:18+08:00"
+    },
+    {
+      "title": "鸿蒙星光盛典举行，余承东致谢合作伙伴",
+      "url": "https://finance.sina.com.cn/china/gncj/2026-12-05/doc-inkcatih1540900.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T19:43:58+08:00"
+    },
+    {
+      "title": "50万人一夜爆仓！比特币跌破4.3万美元",
+      "url": "https://www.tmtpost.com/8230137.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T18:55:48+08:00"
+    },
+    {
+      "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+      "url": "https://www.tmtpost.com/8230048.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T18:44:38+08:00"
+    },
+    {
+      "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
+      "url": "https://www.tmtpost.com/8229966.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T18:39:16+08:00"
+    },
+    {
+      "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
+      "url": "https://www.tmtpost.com/8230083.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T18:38:37+08:00"
+    },
+    {
+      "title": "花上万元找“求职教练”，我被坑惨了",
+      "url": "https://www.tmtpost.com/8230129.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T18:38:34+08:00"
+    },
+    {
+      "title": "口红效应过时了？《经济学人》认为，SPA效应正在兴起",
+      "url": "https://www.tmtpost.com/8229942.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T18:38:33+08:00"
+    },
+    {
+      "title": "云厂商和芯片厂商，开始互换身份",
+      "url": "https://www.tmtpost.com/8229993.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T18:38:32+08:00"
+    },
+    {
+      "title": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？",
+      "url": "https://www.tmtpost.com/8230030.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T18:38:30+08:00"
+    },
+    {
+      "title": "私募总体保持乐观态度，底部信号已较为明显",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-05/doc-inkcaths4772238.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T18:28:00+08:00"
+    },
+    {
+      "title": "宁德隧道事故遇难者家属讲述大巴乘客遇难细节",
+      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanzh4949748.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T17:53:21+08:00"
+    },
+    {
+      "title": "菲律宾央行称12月仍有可能加息",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcanzh4947617.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T17:51:01+08:00"
+    },
+    {
+      "title": "币安推出1000万美元计划，助力加密行业应对人工智能驱动的加密威胁",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcanys8092888.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T17:35:53+08:00"
+    },
+    {
+      "title": "美联储加息路径突变：12月加息25个基点的概率高达96.9%，显著下调对2027年继续加息的押注",
+      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanzh4936559.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T17:30:00+08:00"
+    },
+    {
+      "title": "中信建投：AI助力量子计算加速落地，2027年迎来量子计算投资的黄金时点",
+      "url": "https://finance.sina.com.cn/stock/hyyj/2026-12-05/doc-inkcanzh4927351.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:56:56+08:00"
+    },
+    {
+      "title": "中国汽车卖向全球，谁赚走了海运的钱？",
+      "url": "https://www.tmtpost.com/8229916.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T16:52:04+08:00"
+    },
+    {
+      "title": "人形机器人正在逃离替代窄门",
+      "url": "https://www.tmtpost.com/8229920.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T16:52:02+08:00"
+    },
+    {
+      "title": "AI 是水电，但修路的人不赚钱",
+      "url": "https://www.tmtpost.com/8229888.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T16:38:55+08:00"
+    },
+    {
+      "title": "当年被嫌弃的QQ音乐三巨头，现在成了演唱会印钞机",
+      "url": "https://www.tmtpost.com/8229798.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T16:38:53+08:00"
+    },
+    {
+      "title": "全世界四成的镜片出在这个县级市，一副出厂价只卖几十块",
+      "url": "https://www.tmtpost.com/8229177.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T16:38:49+08:00"
+    },
+    {
+      "title": "豆包开始卖AI同事：字节想让AI真正进入企业",
+      "url": "https://www.tmtpost.com/8229788.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T16:16:45+08:00"
+    },
+    {
+      "title": "2026年AI短剧：狂欢、清场与还债",
+      "url": "https://www.tmtpost.com/8229709.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T16:16:37+08:00"
+    },
+    {
+      "title": "大模型越强，机器人的“大脑”越不值钱",
+      "url": "https://www.tmtpost.com/8229539.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-05T16:01:34+08:00"
+    },
+    {
+      "title": "三乙醇胺硼酸脂商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831304.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "一氯甲基三氯硅烷商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831300.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "二水氯化铜商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831339.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "氨基钠商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanys8054170.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "复合除磷剂商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanys8054173.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "珠碱商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanzh4890447.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "防染盐S商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831322.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "三元酸商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyp4646526.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "固体乙酸钠商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyp4646493.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "苯丙三氮唑商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyp4646487.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "土耳其进口硼酸 商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831330.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "己二酸二辛酯（DOA）商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831344.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "氯甲基三氯硅烷商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831338.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "消毒粉商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanys8054130.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "过氧化二叔丁基商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanys8054164.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "次氯酸消毒液商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanzh4890406.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "防冻液商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanys8054142.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "纺织浆料消泡剂商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyp4646469.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "次氯酸钙商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyp4646555.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "EDTA2钠（螯合剂）商品报价动态（2026-12-05）",
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-05/doc-inkcanyu4831353.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-05T16:01:00+08:00"
+    },
+    {
+      "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T14:48:22+08:00"
+    },
+    {
+      "title": "伊朗媒体：伊朗在霍尔木兹海峡上空击落一架美军F-16战机",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsu8141108.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T14:40:42+08:00"
+    },
+    {
+      "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4720425.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T14:31:56+08:00"
+    },
+    {
+      "title": "盖茨基金会设立首尔办公室",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahth8295151.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T13:28:47+08:00"
+    },
+    {
+      "title": "特朗普任命驻联合国大使沃尔兹为白宫新闻秘书 将于下月履新",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaaky5013626.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T13:22:53+08:00"
+    },
+    {
+      "title": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaakw8224625.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T12:53:56+08:00"
+    },
+    {
+      "title": "加密企业应对量子安全风险 Coinbase启动“红色警报”应急机制",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaakw8216182.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T12:38:41+08:00"
+    },
+    {
+      "title": "美股将和加密货币一样波动？业内担忧23小时交易风险",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazway8296460.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T11:05:31+08:00"
+    },
+    {
+      "title": "英伟达推迟提交关键季报 股价已较10月高点跌近45%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwca5064377.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T10:46:08+08:00"
+    },
+    {
+      "title": "比特币三年来首次跌破50000美元关口",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazway8276408.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T10:26:02+08:00"
+    },
+    {
+      "title": "美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4828912.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-05T10:18:56+08:00"
+    },
     {
       "title": "拉加德将出任世界经济论坛董事会主席",
       "url": "https://finance.sina.com.cn/world/gjcj/2026-12-05/doc-inkazwcm1774185.shtml",
@@ -17,81 +416,11 @@
       "pubDate": "2026-12-05T09:34:28+08:00"
     },
     {
-      "title": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazwca5022424.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T09:28:55+08:00"
-    },
-    {
-      "title": "汽车早报｜奔驰辟谣召回短信 广汽集团11月汽车销量同比下降30.11%",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-05/doc-inkazrux4883369.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T08:33:00+08:00"
-    },
-    {
-      "title": "A股一周牛股出炉：最牛股已翻倍，常山北明涨超58%",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-05/doc-inkazrvm5226784.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T08:30:00+08:00"
-    },
-    {
-      "title": "台积电再向美国追加1000亿美元投资！苹果、AMD高管现场“争抢产能”",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazrvm5203675.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T08:11:58+08:00"
-    },
-    {
-      "title": "新产能预计首年净利超4.4亿元 德方纳米定增计划再进一步 此前被问询“前次募投项目为何未达预计效益”",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-05/doc-inkazrva8320843.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:55:44+08:00"
-    },
-    {
-      "title": "董事长1990生，总经理1996年生，“火盆第一股”雅艺科技创始人辞任董事长，“创二代”两兄弟接班",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazrve5097355.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:53:26+08:00"
-    },
-    {
       "title": "美军F‑16疑似被伊朗导弹击落 飞行员获救",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrve5095873.shtml",
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-05T07:51:09+08:00"
-    },
-    {
-      "title": "全球油气领域人工智能应用提速 迈入规模化商用新阶段",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazrva8312408.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:38:01+08:00"
-    },
-    {
-      "title": "“六张网”+AI应用低估值绩优潜力股出炉，仅12只",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-05/doc-inkazrux4839147.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:30:00+08:00"
-    },
-    {
-      "title": "剑指内幕交易！证监会“新规”要来了，细化完善执法标尺",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-05/doc-inkazrve5086314.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:30:00+08:00"
-    },
-    {
-      "title": "2060年我国终端电气化率将达到62%",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazrve5085549.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:24:00+08:00"
     },
     {
       "title": "一架F-16战机在伊朗附近坠毁，飞行员由无人艇救起",
@@ -106,27 +435,6 @@
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-05T07:01:02+08:00"
-    },
-    {
-      "title": "新势力11月销量： 零跑破11万，小鹏首超6万，理想重回4万线",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-05/doc-inkazrvm5155703.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:00:00+08:00"
-    },
-    {
-      "title": "单月成交量连续8个月同比增长超10% 全国二手房交易升温",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazrux4818720.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:00:00+08:00"
-    },
-    {
-      "title": "马斯克放下了汽车的故事 讲起了机器人、芯片与能源",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazrux4818442.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-05T07:00:00+08:00"
     },
     {
       "title": "大宗商品综述：油价续挫 铜价回落 科技股跌及就业数据疲软 金价涨",
@@ -190,230 +498,6 @@
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-05T06:11:34+08:00"
-    },
-    {
-      "title": "拉加德将出任世界经济论坛主席",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmph5180299.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T06:08:36+08:00"
-    },
-    {
-      "title": "英伟达推迟提交10-Q季度报告 称内控存在重大缺陷",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5250805.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T06:06:55+08:00"
-    },
-    {
-      "title": "比特币逾两年来首次跌破4.8万美元 因人工智能引发对加密技术担忧",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5243153.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T05:53:29+08:00"
-    },
-    {
-      "title": "12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走强",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4904633.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T05:30:14+08:00"
-    },
-    {
-      "title": "特朗普称美联储必须“改变思维方式”",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5214117.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T05:04:51+08:00"
-    },
-    {
-      "title": "非农就业数据令Yardeni大跌眼镜 放弃美联储下周加息50基点的预测",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5150660.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T05:04:23+08:00"
-    },
-    {
-      "title": "报道：英国央行敦促银行尽快采用后量子密码技术",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpe8369781.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T04:51:21+08:00"
-    },
-    {
-      "title": "纽约汇市：美元兑多数G10货币走低 美国就业数据疲软且AI担忧再起",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4871780.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T04:50:29+08:00"
-    },
-    {
-      "title": "富时100指数创新高 表现突出的英国防御型市场成避风港",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5208465.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T04:49:52+08:00"
-    },
-    {
-      "title": "原油：布伦特续挫 股市下跌及年末交投清淡构成压力",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4871403.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T04:49:24+08:00"
-    },
-    {
-      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T03:24:38+08:00"
-    },
-    {
-      "title": "世界经济论坛理事会一致同意邀请拉加德出任主席",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473347.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T03:23:34+08:00"
-    },
-    {
-      "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffk5248828.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T03:16:27+08:00"
-    },
-    {
-      "title": "巨亏33% 对冲基金Haidar遭遇史上最惨烈的月份",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffp8601832.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T02:56:11+08:00"
-    },
-    {
-      "title": "比特币跌破5万美元 因人工智能引发对加密技术担忧",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8465740.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T02:55:40+08:00"
-    },
-    {
-      "title": "欧洲债市：德国国债上涨 科技股下跌引发避险需求及美国就业数据弱",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffp8594348.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-05T02:36:40+08:00"
-    },
-    {
-      "title": "字节何以多女将",
-      "url": "https://www.tmtpost.com/8227972.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T21:24:11+08:00"
-    },
-    {
-      "title": "孙洁掌舵十年，携程不要诸侯了",
-      "url": "https://www.tmtpost.com/8228276.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T20:31:29+08:00"
-    },
-    {
-      "title": "特斯拉FSD在华开推，6.4万元的生意还好做吗？",
-      "url": "https://www.tmtpost.com/8229695.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T20:28:35+08:00"
-    },
-    {
-      "title": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线",
-      "url": "https://www.tmtpost.com/8229664.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T20:27:21+08:00"
-    },
-    {
-      "title": "雪榕生物4500万跨界增资、标的成立刚“满月”，董事会3:2投票撕开内部分歧",
-      "url": "https://www.tmtpost.com/8229452.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T19:58:41+08:00"
-    },
-    {
-      "title": "吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
-      "url": "https://www.tmtpost.com/8229216.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:54:53+08:00"
-    },
-    {
-      "title": "挪瓦咖啡完成近亿元新一轮融资；霸王茶姬Q3净收入同比增长25.1%；波司登创始人高德康拟收购乐卡克55%股权｜消研所周报",
-      "url": "https://www.tmtpost.com/8229368.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:54:22+08:00"
-    },
-    {
-      "title": "电解质水大战，打到了瓶盖里",
-      "url": "https://www.tmtpost.com/8228686.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:53:19+08:00"
-    },
-    {
-      "title": "公寓做“轻”，酒店做“重”，阿里在下什么棋？",
-      "url": "https://www.tmtpost.com/8227892.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:38:16+08:00"
-    },
-    {
-      "title": "山姆忙着卖9.9元的奶茶，消费者买单吗？",
-      "url": "https://www.tmtpost.com/8229008.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:35:32+08:00"
-    },
-    {
-      "title": "一支穿云箭，康方生物要成为国产默沙东？",
-      "url": "https://www.tmtpost.com/8228993.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:28:12+08:00"
-    },
-    {
-      "title": "苏州隐形冠军IPO：一款产品撑起六成营收，苹果、沐曦、燧原是客户",
-      "url": "https://www.tmtpost.com/8229033.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:28:08+08:00"
-    },
-    {
-      "title": "AI时代，我们能从Rockstar和GTA学到什么",
-      "url": "https://www.tmtpost.com/8229052.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:21:34+08:00"
-    },
-    {
-      "title": "营收增5%、净利降七成：携程的利润去哪儿了",
-      "url": "https://www.tmtpost.com/8225815.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:21:26+08:00"
-    },
-    {
-      "title": "一个人募资超200亿，VC圈的超级个体杀疯了",
-      "url": "https://www.tmtpost.com/8229128.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:21:20+08:00"
-    },
-    {
-      "title": "金粒门的新鲜零食，有“保鲜期”吗？",
-      "url": "https://www.tmtpost.com/8229116.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-04T18:18:47+08:00"
     }
   ]
 }

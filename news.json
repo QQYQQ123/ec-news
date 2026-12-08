@@ -1,335 +1,398 @@
 {
-  "updatedAt": "2026-12-08T02:31:20+08:00",
-  "total": 47,
+  "updatedAt": "2026-12-08T12:46:46+08:00",
+  "total": 56,
   "news": [
     {
-      "title": "英伟达聘请罗盛咨询物色第一位首席合规官",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwiz3292463.shtml",
+      "title": "翰思艾泰-B主席张发明拟增持不超过500万港元的股份",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-08/doc-inkckxwm6703434.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-08T02:21:25+08:00"
+      "pubDate": "2026-12-08T12:38:04+08:00"
     },
     {
-      "title": "英伟达股东起诉董事会 指控其在调查未结束时恢复黄仁勋职务",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwkh3189848.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T02:19:07+08:00"
-    },
-    {
-      "title": "Ebury预计美联储12月加息将是本轮最后一次 美元料承压",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwiz3277655.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T01:45:00+08:00"
-    },
-    {
-      "title": "欧洲债市：法国10年期国债收益率收于11周低点",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwkx6896401.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T01:44:06+08:00"
-    },
-    {
-      "title": "欧洲股市下跌 风机叶片断裂事故致维斯塔斯股价大跌",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwiz3277167.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T01:43:27+08:00"
-    },
-    {
-      "title": "富国银行点评美国银行管理层",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwkx6877272.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:59:12+08:00"
-    },
-    {
-      "title": "摩根士丹利策略师看好美股年底反弹 预计美联储会议将提振市场",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwkh3159030.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:57:40+08:00"
-    },
-    {
-      "title": "Uncle Nearest威士忌品牌创始人遭起诉，涉案2.5亿美元欺诈",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwke6381645.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:57:13+08:00"
-    },
-    {
-      "title": "美联储大概率在12月9日加息 —— 对借款人意味着什么",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwiz3254927.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:50:39+08:00"
-    },
-    {
-      "title": "CoreWeave获得融资，保障至2027年的在手订单交付",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwkx6871985.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:45:32+08:00"
-    },
-    {
-      "title": "全球今年广告支出大涨11%，人工智能与商业广告助推行业繁荣",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwke6377077.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:42:56+08:00"
-    },
-    {
-      "title": "福特质量问题倒逼高风险重大整改",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkciwkx6869716.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:40:47+08:00"
-    },
-    {
-      "title": "汇丰策略师看好美股年末行情 称近期跌势并非全面疲软",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcisaz6993588.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:24:52+08:00"
-    },
-    {
-      "title": "渣打网银服务中断逾24小时 疑似网络攻击引发高管对防火墙安全的担忧",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcisaz6990339.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:16:06+08:00"
-    },
-    {
-      "title": "威瑞森达成80亿美元交易，扩大宽带与5G覆盖",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcisac3363096.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:02:40+08:00"
-    },
-    {
-      "title": "纽约联储调查：美国居民债务违约预期下降，美股看涨预期跌至年内低位",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkcisak3266784.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:01:21+08:00"
-    },
-    {
-      "title": "纽约联储调查：消费者通胀预期回落",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkcisac3361792.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-08T00:00:41+08:00"
-    },
-    {
-      "title": "纽约市议会将在12月14日听证会上审议预测市场相关法案",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisak3264422.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-07T23:55:44+08:00"
-    },
-    {
-      "title": "Wolfe Research：比特币守住周末低点至关重要",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisac3358930.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-07T23:53:11+08:00"
-    },
-    {
-      "title": "AI交易板块再度遭遇冲击，摩根大通表示“超级周期”根基仍将稳固",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisak3255106.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-07T23:30:27+08:00"
-    },
-    {
-      "title": "借鉴巴菲特的高效技巧，讲清复杂概念",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisaz6955724.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-07T23:01:51+08:00"
-    },
-    {
-      "title": "涉嫌IPO操纵，这家公司被停牌",
-      "url": "https://finance.sina.com.cn/wm/2026-12-07/doc-inkcisaz6968843.shtml",
+      "title": "固态电池标准启动会倒计时！创业板电池ETF华宝（158078）标的指数涨近2%",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-08/doc-inkckxvu2897493.shtml",
       "source": "新浪综合6",
       "category": "热点",
-      "pubDate": "2026-12-07T23:01:00+08:00"
+      "pubDate": "2026-12-08T12:37:56+08:00"
     },
     {
-      "title": "《纽约时报》将收购影评平台Letterboxd",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisah6462242.shtml",
+      "title": "中广核新能源前11个月累计完成发电量约1.73万吉瓦时 同比减少0.5%",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-08/doc-inkckxvp3083738.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:52:15+08:00"
+      "pubDate": "2026-12-08T12:37:00+08:00"
     },
     {
-      "title": "Meta在欧盟推出个人AI智能体Muse，支持自动购物、预订旅行及协商退款",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisak3237189.shtml",
+      "title": "吉利汽车因雇员行使认股权而发行1万股股份",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-08/doc-inkckxwm6702200.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:48:44+08:00"
+      "pubDate": "2026-12-08T12:36:06+08:00"
     },
     {
-      "title": "纽约州州长提议对大型企业和高收入人群加税 每年筹超30亿美元",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisah6450074.shtml",
+      "title": "中信里昂：复星医药维持“跑赢大市”评级 目标价27.1港元",
+      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-08/doc-inkckxvp3082079.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:36:29+08:00"
+      "pubDate": "2026-12-08T12:34:38+08:00"
     },
     {
-      "title": "300237，重大资产重组！",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-07/doc-inkcisac3312879.shtml",
+      "title": "富瑞：澳门博彩收入12月开局疲弱 重申对濠赌股短期前景审慎",
+      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-08/doc-inkckxvp3081984.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:31:59+08:00"
+      "pubDate": "2026-12-08T12:34:31+08:00"
     },
     {
-      "title": "开盘：纳指跌1.4%，特斯拉与SpaceX终止合并谈判、英伟达再度承压",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisac3312734.shtml",
+      "title": "大华继显：绿城管理控股首予“买入”评级 目标价2港元",
+      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-08/doc-inkckxvp3081903.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:31:43+08:00"
+      "pubDate": "2026-12-08T12:34:26+08:00"
     },
     {
-      "title": "两部门：社保基金会开展直接股权投资等，应当坚持安全至上等原则",
-      "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-07/doc-inkcisac3310940.shtml",
+      "title": "宠物粮广告被指擦边，顽皮道歉：视频由AI自动生成，投放已全部终止",
+      "url": "https://finance.sina.com.cn/china/2026-12-08/doc-inkckxwm6699461.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:29:12+08:00"
+      "pubDate": "2026-12-08T12:32:33+08:00"
     },
     {
-      "title": "纽约时报将以3.3亿美元收购影迷社群Letterboxd",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisah6444573.shtml",
+      "title": "西贝转让旗下两家公司 接盘方为康安利丰",
+      "url": "https://finance.sina.com.cn/china/2026-12-08/doc-inkckxwm6694442.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:29:08+08:00"
+      "pubDate": "2026-12-08T12:24:18+08:00"
     },
     {
-      "title": "科技催生全天候运转型经济 更多数据中心落地拉丁美洲",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisac3306603.shtml",
+      "title": "亚马逊清退AI玩具：卖家手里的CPC证书，只是硬件安全",
+      "url": "https://www.tmtpost.com/8231147.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T12:19:07+08:00"
+    },
+    {
+      "title": "Google X Founder Says AI Pushes Humanity Towards Technological Escape Velocity",
+      "url": "https://www.tmtpost.com/8232652.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T12:15:05+08:00"
+    },
+    {
+      "title": "苹果酝酿AI版App Store，一场比“苹果税”更大的生意",
+      "url": "https://www.tmtpost.com/8232549.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T12:13:14+08:00"
+    },
+    {
+      "title": "明星下场抢生意、陷高溢价争议，“杂货界爱马仕”还能红多久？",
+      "url": "https://www.tmtpost.com/8232541.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T12:09:51+08:00"
+    },
+    {
+      "title": "i人吃出万亿级“一人食”",
+      "url": "https://www.tmtpost.com/8232171.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T12:09:45+08:00"
+    },
+    {
+      "title": "段永平：AI写了99%的代码，码农的工作大概是没了",
+      "url": "https://finance.sina.com.cn/china/2026-12-08/doc-inkckxvp3060311.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:26:12+08:00"
+      "pubDate": "2026-12-08T12:07:08+08:00"
     },
     {
-      "title": "字母表集团旗下Wing无人机配送业务扩大与DoorDash的合作",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisak3218629.shtml",
+      "title": "澳大利亚国民银行：澳元前景取决于美联储决议",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckxvp3058981.shtml",
       "source": "新浪综合",
       "category": "热点",
-      "pubDate": "2026-12-07T22:22:05+08:00"
+      "pubDate": "2026-12-08T12:05:41+08:00"
     },
     {
-      "title": "主业增长疲软，春晖智控押注春晖仪表“并表救业绩”|并购一线",
-      "url": "https://www.tmtpost.com/8231888.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T20:40:44+08:00"
+      "title": "马来西亚首都变电站起火导致大面积停电",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckxvu2872674.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T12:03:40+08:00"
     },
     {
-      "title": "Mini LED背光技术救不了电视行业",
-      "url": "https://www.tmtpost.com/8231643.html",
+      "title": "铂钯价格双双上涨，为什么铂金明年更容易短缺？",
+      "url": "https://www.tmtpost.com/8232406.html",
       "source": "钛媒体",
       "category": "科技",
-      "pubDate": "2026-12-07T19:01:12+08:00"
+      "pubDate": "2026-12-08T12:03:37+08:00"
     },
     {
-      "title": "人类终于找到红斑狼疮的“命门”",
-      "url": "https://www.tmtpost.com/8231625.html",
+      "title": "小核酸加速纵深“破圈”",
+      "url": "https://www.tmtpost.com/8232365.html",
       "source": "钛媒体",
       "category": "科技",
-      "pubDate": "2026-12-07T18:53:54+08:00"
+      "pubDate": "2026-12-08T12:03:33+08:00"
     },
     {
-      "title": "三大门户的AI避险记",
-      "url": "https://www.tmtpost.com/8231640.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T18:53:52+08:00"
+      "title": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃 智谱涨超10%",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkckxvu2870874.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T12:00:57+08:00"
     },
     {
-      "title": "五年前拼命买，现在排队卖：全球CXO集体做减法",
-      "url": "https://www.tmtpost.com/8231518.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T18:43:49+08:00"
+      "title": "澳大利亚大型连锁超市Woolworths因网络安全事件关闭线上购物服务",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckxwm6673147.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T12:00:06+08:00"
     },
     {
-      "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
-      "url": "https://www.tmtpost.com/8231521.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T18:43:48+08:00"
+      "title": "澳大利亚央行维持关键利率不变 以评估之前激进加息的影响",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpu6220660.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:55:27+08:00"
     },
     {
-      "title": "一大波米哈游玩家竟然集体上岛种地养老了",
-      "url": "https://www.tmtpost.com/8231581.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T18:43:46+08:00"
+      "title": "澳洲央行暂停加息，因经济增长放缓通胀依然高企",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktqp6798015.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:52:23+08:00"
     },
     {
-      "title": "从《姜子牙》到《疍家风云》：老牌导演，自学用AI拍动画长片",
-      "url": "https://www.tmtpost.com/8231535.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T18:43:43+08:00"
+      "title": "日本30年期国债拍卖需求强劲 投标倍数高于12个月均值",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpu6217809.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:51:44+08:00"
     },
     {
-      "title": "MiniMax不是慕容复",
-      "url": "https://www.tmtpost.com/8231542.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T18:43:41+08:00"
+      "title": "英矽智能午前涨超5% 公司与THPharm达成阶段性合作成果",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkcktqp6795604.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:49:45+08:00"
     },
     {
-      "title": "具身智能热潮中，他们给AI恋人“手搓”身体",
-      "url": "https://www.tmtpost.com/8231597.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T18:43:39+08:00"
+      "title": "康耐特光学午前涨超5% AI眼镜有望成为个人AI终端的主要增量",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkcktpu6214764.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:47:33+08:00"
     },
     {
-      "title": "侵入式脑机接口最空的一层，在卖出去之后",
-      "url": "https://www.tmtpost.com/8231547.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T18:43:37+08:00"
+      "title": "政策预期与产业催化共振，跨年布局窗口显现，沪深300ETF华泰柏瑞（510300）备受资金关注",
+      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-08/doc-inkcktqp6791226.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:45:11+08:00"
     },
     {
-      "title": "华锐精密拟7.2亿收购明和通达加码PCB钻针，刀具提价红利渐弱、协同待验证 ｜并购一线",
-      "url": "https://www.tmtpost.com/8231483.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T17:29:45+08:00"
+      "title": "达利欧最新警告：AI热潮暗藏泡沫",
+      "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkckxvp3060179.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:44:58+08:00"
     },
     {
-      "title": "万亿光伏出海大变局",
-      "url": "https://www.tmtpost.com/8231486.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T16:17:35+08:00"
+      "title": "礼来批准最多300亿美元回购",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktqp6790861.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:44:49+08:00"
     },
     {
-      "title": "合成数据：具身智能的\"预制菜\"，不是\"满汉全席\"",
-      "url": "https://www.tmtpost.com/8231374.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T16:17:32+08:00"
+      "title": "港股震荡走高，恒生指数涨幅扩大逾1%",
+      "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-08/doc-inkcktpw2990995.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:44:22+08:00"
     },
     {
-      "title": "3C 风波背后，安克还困在组织里",
-      "url": "https://www.tmtpost.com/8231230.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-07T16:17:29+08:00"
+      "title": "一周内两家机构反向操作，美光成了华尔街分歧最大的股票",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpu6211607.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:43:43+08:00"
     },
     {
-      "title": "人均价值2800万美元，17岁陈广宇加入一场豪赌",
-      "url": "https://www.tmtpost.com/8231449.html",
+      "title": "瑞银中国杨德行：投资中国，正在从是否配置转向如何精准配置",
+      "url": "https://finance.sina.com.cn/hy/hyjz/2026-12-08/doc-inkcktpr3177016.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:43:32+08:00"
+    },
+    {
+      "title": "合并叙事落空，特斯拉回到增长问题",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpw2986999.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:41:44+08:00"
+    },
+    {
+      "title": "埃森哲解雇美洲区负责人",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpr3154510.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:30:57+08:00"
+    },
+    {
+      "title": "Meta在欧盟上线Muse人工智能功能",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktqp6772704.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:30:21+08:00"
+    },
+    {
+      "title": "机构：把握科技反弹窗口，聚焦物理AI与国产链！科创人工智能ETF华宝（589520）跟踪指数盘中大涨3.3%",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-08/doc-inkcktpu6199923.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:30:12+08:00"
+    },
+    {
+      "title": "阿里来跟字节的Seedance抢生意了",
+      "url": "https://www.tmtpost.com/8232182.html",
       "source": "钛媒体",
       "category": "科技",
-      "pubDate": "2026-12-07T15:59:07+08:00"
+      "pubDate": "2026-12-08T11:29:14+08:00"
+    },
+    {
+      "title": "马建堂：推动科技创新和产业创新融合，最好的金融工具是科创资本",
+      "url": "https://finance.sina.com.cn/hy/hyjz/2026-12-08/doc-inkcktpw2986699.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:28:33+08:00"
+    },
+    {
+      "title": "智谱盘中涨超16% 智谱近期发布GLM-5.4 网络安全有望打开第二条需求曲线",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkcktpr3150721.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:27:54+08:00"
+    },
+    {
+      "title": "2026年11月全国期货市场交易情况：成交量同比增长54.42%",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-08/doc-inkcktpw2973917.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:27:21+08:00"
+    },
+    {
+      "title": "AGCO披露网络安全事件，股价盘后跌5.9%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktqp6768932.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:26:58+08:00"
+    },
+    {
+      "title": "优必选早盘涨逾5% 新一代工业人形机器人Walker S3实现显著成本下降",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkcktqp6767727.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:25:42+08:00"
+    },
+    {
+      "title": "日本投资者10月净买入德国主权债6,870亿日元，创20个月新高",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpw2972508.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:25:26+08:00"
+    },
+    {
+      "title": "23小时交易落地，流动性分布正在改变",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktqp6764313.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:22:23+08:00"
+    },
+    {
+      "title": "创新实业盘中涨近6% 沙特50万吨电解铝项目获沙特主权基金PIF超2亿美元入股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkcktpu6192942.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-08T11:22:23+08:00"
+    },
+    {
+      "title": "默沙东的对手在中国，后手也在中国",
+      "url": "https://www.tmtpost.com/8232267.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T11:06:30+08:00"
+    },
+    {
+      "title": "16大品牌、24年，全球首席增长官（CGO）演进全景图",
+      "url": "https://www.tmtpost.com/8232204.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T11:05:08+08:00"
+    },
+    {
+      "title": "国际酒店集团在华的下一个千店计划，本土业主开始反向定价",
+      "url": "https://www.tmtpost.com/8232202.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T11:03:07+08:00"
+    },
+    {
+      "title": "9家大厂、40次换将、CEO一个没动：谁在2026年悄悄交出了权力？",
+      "url": "https://www.tmtpost.com/8232288.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T11:02:46+08:00"
+    },
+    {
+      "title": "大摩更青睐这家冷门AI供应商，而非“变数股”苹果",
+      "url": "https://www.tmtpost.com/8232502.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T11:01:26+08:00"
+    },
+    {
+      "title": "餐饮增速冠军，居然不是火锅和奶茶",
+      "url": "https://www.tmtpost.com/8232196.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T11:01:13+08:00"
+    },
+    {
+      "title": "GE Vernova股票再遭下调评级，华尔街担心AI热潮",
+      "url": "https://www.tmtpost.com/8232495.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T11:00:40+08:00"
+    },
+    {
+      "title": "特斯拉和SpaceX因估值僵局终止合并谈判",
+      "url": "https://www.tmtpost.com/8231964.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T10:59:17+08:00"
+    },
+    {
+      "title": "断供后遗症，困住a2奶粉",
+      "url": "https://www.tmtpost.com/8232093.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T10:56:38+08:00"
+    },
+    {
+      "title": "迟到的FSD，着急的特斯拉",
+      "url": "https://www.tmtpost.com/8232167.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T10:54:11+08:00"
+    },
+    {
+      "title": "田野股份造假上市，新茶饮“卖水人”走到退市边缘",
+      "url": "https://www.tmtpost.com/8232155.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-08T10:54:07+08:00"
     }
   ]
 }

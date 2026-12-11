@@ -1,230 +1,223 @@
 {
-  "updatedAt": "2026-12-12T01:35:53+08:00",
-  "total": 48,
+  "updatedAt": "2026-12-12T06:54:29+08:00",
+  "total": 47,
   "news": [
+    {
+      "title": "大宗商品综述：油价下挫 铝价走低 金价反弹",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3126009.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T06:49:12+08:00"
+    },
+    {
+      "title": "OpenAI冲刺2027年初IPO 继SpaceX与Anthropic之后，下一家万亿级巨头来了？",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikz6080031.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T06:44:45+08:00"
+    },
+    {
+      "title": "特朗普签署备忘录 扩大AI在联邦网络安全防护中的应用",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikz6077578.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T06:38:43+08:00"
+    },
+    {
+      "title": "美国股市：科技股上涨带动大盘反弹 油价大跌缓解通胀担忧",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcviku5634497.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T06:37:15+08:00"
+    },
+    {
+      "title": "12月12日美股成交额前20：科技与AI龙头强势回暖 美光大涨6.62% Shopify飙升逾10%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3120640.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T06:36:01+08:00"
+    },
+    {
+      "title": "除了12315，还有哪些正规的投诉渠道？七个渠道按场景对号入座",
+      "url": "https://finance.sina.com.cn/consume/xiaofei/2026-12-12/doc-inkctvii3400339.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-12T06:30:00+08:00"
+    },
+    {
+      "title": "12月12日热门中概股普涨，拼多多涨超4%，百度涨近7%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikz6067218.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T06:19:54+08:00"
+    },
+    {
+      "title": "12月12日外盘头条：俄乌支持节日停火提议 OpenAI发布GPT-6.3 Astra模型 盖茨批评特朗普推动黄仁勋复职",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikx4635495.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T06:11:03+08:00"
+    },
+    {
+      "title": "美元创特朗普2024年胜选以来的最长连周上涨纪录",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikz6055529.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:58:31+08:00"
+    },
+    {
+      "title": "普京和泽连斯基支持节日停火提议 同意进行开战以来最大规模换俘",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcviku5614463.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:56:56+08:00"
+    },
+    {
+      "title": "12月12日收盘：三大指数涨跌不一 纳指涨超1% 费城半导体指数涨超4%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3092664.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:43:31+08:00"
+    },
+    {
+      "title": "爱尔兰瑞安航空部分数据泄露 涉及约50万名乘客",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvikr3090505.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:34:35+08:00"
+    },
+    {
+      "title": "美国地区银行股指数跌入熊市 受网络安全风险和利率忧虑影响",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikx4629587.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:10:23+08:00"
+    },
+    {
+      "title": "美联储理事库克称5月将举行金融稳定会议 聚焦AI及其他潜在风险",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3069559.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:07:30+08:00"
+    },
+    {
+      "title": "美联储理事沃勒称收到特朗普要求降息的邮件 看完已删",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3069027.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:06:15+08:00"
+    },
+    {
+      "title": "OpenAI发布新版Astra AI模型 前代产品使用体验受质疑",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3068142.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:04:14+08:00"
+    },
+    {
+      "title": "知名投资者Chanos做空多家私募股权公司 但认为标普500指数估值合理",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikz6023052.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:02:18+08:00"
+    },
+    {
+      "title": "美联储重启储备管理购债操作 防范年末资金市场紧张",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikz6022621.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T05:01:23+08:00"
+    },
+    {
+      "title": "美国能源部长称希望更多油轮过航霍尔木兹海峡",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3066150.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T04:59:54+08:00"
+    },
+    {
+      "title": "OpenAI发布GPT 6.3 Astra",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvcaz4705597.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T03:24:06+08:00"
+    },
+    {
+      "title": "油价重挫 避险情绪蔓延引发算法交易抛售",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvcat3160795.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T03:15:54+08:00"
+    },
+    {
+      "title": "美联储理事库克的律师对白宫听证会公正性表达新的担忧",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvcat3160435.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T03:14:51+08:00"
+    },
+    {
+      "title": "俄总统助理：普京提议在新年期间实施停火",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvcaw5689221.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T03:14:41+08:00"
+    },
+    {
+      "title": "法国预算僵局有望化解 勒庞所属政党表示不会推动倒阁",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvccc6110577.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T02:56:10+08:00"
+    },
+    {
+      "title": "奈飞击败福克斯 夺得男足世界杯美国转播权",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvccc6106412.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T02:43:29+08:00"
+    },
+    {
+      "title": "马克龙不再坚持年底期限 改口称明年1月峰会仍可讨论欧盟预算案",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvcaw5674936.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T02:32:29+08:00"
+    },
+    {
+      "title": "欧洲股市连续第二日走低 油价下跌拖累能源股重挫",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuy5796282.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T02:09:15+08:00"
+    },
+    {
+      "title": "Anthropic承销行下周将发布研报 华尔街看涨情绪面临考验",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuy5791389.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T01:57:22+08:00"
+    },
+    {
+      "title": "内塔尼亚胡已在筹划东山再起 誓言要推翻以色列新政府",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3258456.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T01:48:54+08:00"
+    },
+    {
+      "title": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3258045.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-12T01:47:48+08:00"
+    },
     {
       "title": "欧洲债市：各期限国债普涨 市场削减对央行加息押注",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6205695.shtml",
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-12T01:26:38+08:00"
-    },
-    {
-      "title": "法国总理绕过国民议会推进部分预算案 押注勒庞不会支持倒阁",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3249203.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T01:25:24+08:00"
-    },
-    {
-      "title": "美联储理事库克的律师对白宫听证会表达新的担忧",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3248007.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T01:23:11+08:00"
-    },
-    {
-      "title": "特朗普宣布普京同意在新年及东正教圣诞节期间停火",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6200947.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T01:15:05+08:00"
-    },
-    {
-      "title": "富国银行、摩根大通发现散户投资者显露疲态",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvc4788549.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T01:06:06+08:00"
-    },
-    {
-      "title": "芝加哥联储主席古尔斯比担忧通胀正在 “恶化”",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3240847.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T01:04:54+08:00"
-    },
-    {
-      "title": "美股周四的大跌，对投资者意味着什么",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvc4787256.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T01:03:30+08:00"
-    },
-    {
-      "title": "Principal系统故障：美国运通、味好美提示 401 (k) 服务商持续受扰",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvc4786147.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T01:01:32+08:00"
-    },
-    {
-      "title": "里士满联储行长：企业决意向客户转嫁成本压力",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvc4785861.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T01:00:43+08:00"
-    },
-    {
-      "title": "美国信安遭网络攻击 导致美国运通等公司401(k)退休计划受影响",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3234119.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T00:49:46+08:00"
-    },
-    {
-      "title": "富国银行首次覆盖特斯拉：人形机器人业务的增长潜力已反映在股价中",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuy5751914.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T00:14:09+08:00"
-    },
-    {
-      "title": "距离政府停摆截止仅剩数小时，参议院即将审议拨款法案",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6173187.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T00:13:28+08:00"
-    },
-    {
-      "title": "以色列新任总理加迪・艾森科特简介",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6170495.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T00:09:42+08:00"
-    },
-    {
-      "title": "美联储古尔斯比警告美国通胀正从供应冲击转向需求过热，若物价压力持续或需加快加息",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcusnx3343583.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T00:06:07+08:00"
-    },
-    {
-      "title": "民调：腐败担忧笼罩美国，公职人员炒股禁令高居选民优先议题榜首",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuspf4892434.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T00:05:02+08:00"
-    },
-    {
-      "title": "比尔·盖茨批评特朗普推动黄仁勋复职 称政府干预“非常不寻常”",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcusnx3342060.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T00:03:32+08:00"
-    },
-    {
-      "title": "Anthropic今日盘后纳入罗素系列指数，预计将迎来25亿美元被动买盘，3.03亿股下周面临解禁",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcusnx3341426.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-12T00:02:28+08:00"
-    },
-    {
-      "title": "华尔街警告：美联储停止加息未必是利好，2027年美股上涨将更加依赖企业盈利增长",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspa5865759.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:39:31+08:00"
-    },
-    {
-      "title": "2026年市场中价值股大幅跑赢成长股，现在切换风格还来得及吗？",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspf4877582.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:30:23+08:00"
-    },
-    {
-      "title": "比特币跳水击穿4.6万美元，国际油价跌超7%，黄金跌破3690美元，美股芯片股普涨",
-      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcuspf4879258.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:29:58+08:00"
-    },
-    {
-      "title": "纽约对亚马逊发起监管挑战，或将成为其他城市效仿范本",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcusnx3318339.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:13:22+08:00"
-    },
-    {
-      "title": "这里有个特例：数据中心反而帮当地居民降低了电费",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspf4869058.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:09:07+08:00"
-    },
-    {
-      "title": "大众将在圣诞节前就奥迪美国新工厂作出最终裁定",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspi6270008.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:05:58+08:00"
-    },
-    {
-      "title": "IBM向投资者阐述量子计算商业方案：预计十年内年收入潜力至少300亿美元",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspa5850112.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:03:30+08:00"
-    },
-    {
-      "title": "美国地区银行股指数势将迈入熊市 受网络安全风险和利率忧虑影响",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspf4863330.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:01:40+08:00"
-    },
-    {
-      "title": "数据中心加剧用工荒 三星美国晶圆厂面临人才外流压力",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspa5848022.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T23:01:18+08:00"
-    },
-    {
-      "title": "德州三分之二申请接入电网的数据中心项目尚无客户",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspi6259860.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T22:54:22+08:00"
-    },
-    {
-      "title": "特斯拉Robotaxi服务落地迈阿密 Cybercab一口价5美元",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspf4856001.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T22:54:12+08:00"
-    },
-    {
-      "title": "基金经理：AI投资下一阶段将更有利于前沿模型开发商",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcusnx3303315.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T22:53:24+08:00"
-    },
-    {
-      "title": "中证协划定保代执业硬红线：全链条禁止违规入股，明确AI不能代替尽调",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-11/doc-inkcusnx3300986.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-11T22:48:46+08:00"
-    },
-    {
-      "title": "花旗建议做多美元兑加元：市场低估美联储鹰派立场，加拿大央行加息周期或接近尾声",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspf4851920.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T22:47:25+08:00"
-    },
-    {
-      "title": "马杜罗被捕后 美国向委内瑞拉空运现金逾5亿美元",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspi6255276.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-11T22:47:19+08:00"
     },
     {
       "title": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线",
@@ -246,6 +239,20 @@
       "source": "钛媒体",
       "category": "科技",
       "pubDate": "2026-12-11T20:08:15+08:00"
+    },
+    {
+      "title": "系好安全带：年末震荡，或为股市2027平稳行情铺路",
+      "url": "https://www.tmtpost.com/8237621.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-11T20:01:06+08:00"
+    },
+    {
+      "title": "Alphabet及另外9只，是我们看好的2027年标的",
+      "url": "https://www.tmtpost.com/8237619.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-11T20:00:51+08:00"
     },
     {
       "title": "年轻人的闲置经济学：一场2万亿的消费转向",
@@ -323,20 +330,6 @@
       "source": "钛媒体",
       "category": "科技",
       "pubDate": "2026-12-11T17:54:41+08:00"
-    },
-    {
-      "title": "实测Nano Banana 3：生图模型开始交“源文件”，设计师要爽翻了？",
-      "url": "https://www.tmtpost.com/8237235.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-11T17:48:24+08:00"
-    },
-    {
-      "title": "不想变老的打工人，把山姆399元的抗炎三件套买火了",
-      "url": "https://www.tmtpost.com/8237357.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-11T17:48:21+08:00"
     }
   ]
 }

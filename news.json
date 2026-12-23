@@ -1,7 +1,189 @@
 {
-  "updatedAt": "2026-12-24T00:59:49+08:00",
-  "total": 54,
+  "updatedAt": "2026-12-24T06:32:25+08:00",
+  "total": 47,
   "news": [
+    {
+      "title": "12月24日美股成交额前20：英伟达涨超4% 特朗普拖延签署芯片出口管控法案",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqyt7113523.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T06:23:57+08:00"
+    },
+    {
+      "title": "美国股市：芯片股助推大盘上涨 市场乐见中美贸易休战期延长",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqxv6355628.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T06:05:07+08:00"
+    },
+    {
+      "title": "12月24日热门中概股涨跌不一 网易B站涨超1% 小鹏蔚来跌超4%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqyt7091937.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T05:46:27+08:00"
+    },
+    {
+      "title": "美国拟建立针对外国制造电网设备的审查机制",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqyn7411501.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T05:43:41+08:00"
+    },
+    {
+      "title": "12月24日外盘头条：俄乌节日停火 联大任命波拉德代理秘书长 SpaceX对乌境内星链限速 美新屋销售大幅下滑",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksq7532548.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T05:31:51+08:00"
+    },
+    {
+      "title": "俄乌开启节日停火 持久和平仍难实现",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksh1352114.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T05:30:00+08:00"
+    },
+    {
+      "title": "12月24日收盘：美股三大指数收涨 道指重回50000点上方 英伟达反弹4%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksh1343471.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T05:16:47+08:00"
+    },
+    {
+      "title": "联合国大会任命波拉德为代理秘书长 接替即将卸任的古特雷斯",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksq7518687.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T05:10:11+08:00"
+    },
+    {
+      "title": "原油：油价下跌 特朗普称暂无立即打击伊朗的计划",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksv7203477.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T05:09:49+08:00"
+    },
+    {
+      "title": "美国债市：国债窄幅波动 PCE数据公布后维持小跌 TIPS发行需求良好",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksv7203305.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T05:09:23+08:00"
+    },
+    {
+      "title": "SpaceX：在星链限速后，发现乌克兰存在“大范围”未经授权的无人机使用",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfekrx6424384.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T03:41:28+08:00"
+    },
+    {
+      "title": "谈判告吹近两年后 日产汽车重启与本田的合并谈判",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksh1298654.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T03:36:50+08:00"
+    },
+    {
+      "title": "日产和本田计划举行投资谈判",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksh1297236.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T03:32:54+08:00"
+    },
+    {
+      "title": "美国耐用品制造业增长范围扩大至49个州 创有记录以来最高",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfekrx6421969.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T03:32:40+08:00"
+    },
+    {
+      "title": "SpaceX披露乌克兰星链限速事件更多细节",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqyt7101911.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T03:00:39+08:00"
+    },
+    {
+      "title": "高盛将收购美国金瑞基金旗下主题ETF 进一步扩充产品阵容",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeekx7285147.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T02:51:58+08:00"
+    },
+    {
+      "title": "芯片出口管制恐招致全球反弹 特朗普面临艰难抉择",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeeks7599208.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T02:46:11+08:00"
+    },
+    {
+      "title": "富途美国清算子公司被指未能识别可疑交易 同意付罚款1000万美元",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeekk1408300.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T02:36:34+08:00"
+    },
+    {
+      "title": "美国5年期通胀保值国债发行需求良好 中标收益率为2.712%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeekk1405961.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T02:31:12+08:00"
+    },
+    {
+      "title": "芬兰空军在本国领空击落疑似无人机或导弹 为上世纪40年代以来首次",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeekk1391086.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T01:59:13+08:00"
+    },
+    {
+      "title": "欧洲股市连续第五天上涨 油价下跌推动周期性板块走强",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeeks7559488.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T01:33:45+08:00"
+    },
+    {
+      "title": "欧洲债市：欧洲债券连续第三天走低",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeekx7246005.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T01:12:00+08:00"
+    },
+    {
+      "title": "美国参议员要求审查联邦统计机构 指特朗普政府损害经济数据公信力",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyau7678798.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T01:07:31+08:00"
+    },
+    {
+      "title": "美股金属与铀ETF上涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyac6628062.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T01:03:43+08:00"
+    },
+    {
+      "title": "宏观研究委员会：股市将继续震荡",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7372979.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T01:02:09+08:00"
+    },
+    {
+      "title": "Tastrytrade出现短暂服务中断，交易访问暂时受阻",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyan1496526.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-24T01:00:47+08:00"
+    },
     {
       "title": "OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyau7674782.shtml",
@@ -31,242 +213,11 @@
       "pubDate": "2026-12-24T00:48:39+08:00"
     },
     {
-      "title": "法院为额外300亿美元关税退税扫清障碍",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyac6621395.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-24T00:47:11+08:00"
-    },
-    {
-      "title": "通胀与增长数据强化加息预期，美元走强",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyau7668632.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-24T00:45:24+08:00"
-    },
-    {
-      "title": "需求与关税担忧推动亚洲-美国海运集装箱即期运价上涨3%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyan1488116.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-24T00:42:23+08:00"
-    },
-    {
-      "title": "大客户依赖研究|福建三星IPO：前五大客户收入占比高出同行均值 报告期内曾被警示",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-24/doc-inkfcyan1468916.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-24T00:09:50+08:00"
-    },
-    {
-      "title": "美国11月新房销售降至四年多来最低",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7346120.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-24T00:09:00+08:00"
-    },
-    {
-      "title": "华尔街震荡：大型科技股下跌，防御股上涨，加息预期不变",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyac6599742.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-24T00:07:35+08:00"
-    },
-    {
-      "title": "智能眼镜面临全球日益强烈的隐私监管反弹",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7343361.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-24T00:03:14+08:00"
-    },
-    {
-      "title": "法国总统选举提前一周 两轮投票定于明年4月11日和25日举行",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7641295.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:56:34+08:00"
-    },
-    {
-      "title": "Prologis以3.52亿美元收购，领跑2026年南佛罗里达工业地产交易",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7639045.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:51:13+08:00"
-    },
-    {
-      "title": "美国有多少家庭没有信用卡债务？",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7638323.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:49:33+08:00"
-    },
-    {
-      "title": "美联储加息突传新消息：最青睐通胀指标创三年新高",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcyac6594869.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:49:33+08:00"
-    },
-    {
       "title": "磷化铟扩产潮起：云南锗业36亿定增亮相，海外衬底龙头集体重挫",
       "url": "https://www.tmtpost.com/8251093.html",
       "source": "钛媒体",
       "category": "科技",
       "pubDate": "2026-12-23T23:43:37+08:00"
-    },
-    {
-      "title": "SpaceX盘中涨幅明显 分析师上调其评级和目标价",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyaz7331462.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:39:48+08:00"
-    },
-    {
-      "title": "EIA：美国上周原油库存增加82.8万桶 预估中值为减少100万桶",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7630801.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:37:51+08:00"
-    },
-    {
-      "title": "法国总统选举将于明年4月11日和25日举行两轮投票",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7630404.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:37:06+08:00"
-    },
-    {
-      "title": "美国11月新屋销售大幅下滑 创逾四年来最低水平",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyaz7329100.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:35:03+08:00"
-    },
-    {
-      "title": "大客户依赖研究|德博科技IPO：第一大客户收入占比逐年提升 高于同行均值",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-23/doc-inkfcyau7629021.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:33:50+08:00"
-    },
-    {
-      "title": "法巴银行据悉制定新战略 将有形股本回报率目标定在15%以上",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7627788.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:31:12+08:00"
-    },
-    {
-      "title": "Anthropic股价在两日累计下跌11%后大幅反弹",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7627594.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:30:33+08:00"
-    },
-    {
-      "title": "圣诞老人行情：何时出现？投资者应据此交易吗？",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyac6580822.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:26:56+08:00"
-    },
-    {
-      "title": "加拿大10月经济温和增长0.2%，符合预期",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyaz7325022.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:22:00+08:00"
-    },
-    {
-      "title": "美国11月份新建住宅折合年率销量下降11.1%至56.2万套",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyan1444207.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:15:52+08:00"
-    },
-    {
-      "title": "600807将被“ST”，周五复牌",
-      "url": "https://finance.sina.com.cn/wm/2026-12-23/doc-inkfcyac6581405.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:12:49+08:00"
-    },
-    {
-      "title": "大客户依赖研究|大昌科技二度IPO终止 对奇瑞销售占比连续三年超50%",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-23/doc-inkfcyan1442698.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:11:51+08:00"
-    },
-    {
-      "title": "大客户依赖研究|博涛智能IPO：前五大客户收入占比超同行 前次IPO被抽中现场检查后撤回",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-23/doc-inkfcyac6574572.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:08:00+08:00"
-    },
-    {
-      "title": "美国第三季度GDP增速维持4.3%不变",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyaz7318692.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:03:53+08:00"
-    },
-    {
-      "title": "大客户依赖研究|贝昂智能IPO：前五大客户集中度显著高于同行 对第一大客户收入占比骤降至50%以下",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-23/doc-inkfcyau7617781.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:03:39+08:00"
-    },
-    {
-      "title": "SpaceX获上调，eBay遭下调：今日华尔街顶级分析师评级汇总",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyaz7317581.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T23:01:39+08:00"
-    },
-    {
-      "title": "OpenAI的写诗智能体刚刚证明：在这个小小的方面，机器人并不比我们强",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyaz7316849.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T22:59:45+08:00"
-    },
-    {
-      "title": "Altria与日本烟草将收购Imperial的报价提高至300亿英镑 称为最终报价",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcyau7612850.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T22:53:11+08:00"
-    },
-    {
-      "title": "谷歌云与通用汽车合作推出OnStar车载助手",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfctvc7436689.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T22:40:55+08:00"
-    },
-    {
-      "title": "美国11月耐用品订单降幅超预期",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfctuf6690733.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T22:40:48+08:00"
-    },
-    {
-      "title": "奥驰亚与日本烟草向帝国品牌提出386亿美元最终收购报价",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfctuf6689113.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T22:39:09+08:00"
-    },
-    {
-      "title": "特朗普计划签署农业法案 拟为农户兜底",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfctuw7723909.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-23T22:34:31+08:00"
     },
     {
       "title": "OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权",

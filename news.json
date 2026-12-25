@@ -1,27 +1,237 @@
 {
-  "updatedAt": "2026-12-25T21:05:58+08:00",
-  "total": 53,
+  "updatedAt": "2026-12-26T03:32:43+08:00",
+  "total": 68,
   "news": [
+    {
+      "title": "圣诞节美股债市全天休市，汇市清淡交投，下周一恢复交易",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqh0681560.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-26T01:19:32+08:00"
+    },
+    {
+      "title": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqx6833436.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-26T00:58:16+08:00"
+    },
+    {
+      "title": "印度梅加拉亚邦一非法煤矿据报发生爆炸 造成5人死亡",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfknhz6959911.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-26T00:49:32+08:00"
+    },
+    {
+      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+      "url": "https://www.tmtpost.com/8253796.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-26T00:13:05+08:00"
+    },
+    {
+      "title": "Coinbase因存款处理程序漏洞遭利用，损失超过8000万美元",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhz6913243.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:52:19+08:00"
+    },
+    {
+      "title": "关于债市，央行例会提及密切关注主要投资者的非理性交易行为！释放什么信号？",
+      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfknhs6922603.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:46:16+08:00"
+    },
+    {
+      "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhx6328697.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:44:40+08:00"
+    },
+    {
+      "title": "量价持续低迷，A股“红包行情”还能否到来？",
+      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfknhs6919148.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:39:48+08:00"
+    },
+    {
+      "title": "江西唯一上市券商，补缴税款及滞纳金超4100万元！公司市值近200亿，前三季度净利约2.5亿元",
+      "url": "https://finance.sina.com.cn/stock/quanshang/qsyj/2026-12-25/doc-inkfknhx6327820.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:35:07+08:00"
+    },
+    {
+      "title": "双重红线跌破后，又20cm跌停！*ST航图最新公告，股价年内跌逾98%",
+      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfyn0867003.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:32:09+08:00"
+    },
+    {
+      "title": "报道：伊朗寻求摆脱对原油出口的依赖",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7044045.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:29:22+08:00"
+    },
+    {
+      "title": "华尔街投行：黄金在年末暴跌后，2027年有望回升",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7043934.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:28:54+08:00"
+    },
+    {
+      "title": "商务部：美相关立法若实施，必将引发国际产供链的巨大震荡和混乱",
+      "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-25/doc-inkfkfyz6453720.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:26:16+08:00"
+    },
+    {
+      "title": "OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyn0858855.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:18:06+08:00"
+    },
+    {
+      "title": "汇添富的“博时情结”不是巧合",
+      "url": "https://finance.sina.com.cn/money/fund/jjyj/2026-12-25/doc-inkfkfyu7040213.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:11:37+08:00"
+    },
+    {
+      "title": "千亿公募总经理变更",
+      "url": "https://finance.sina.com.cn/money/fund/jjyj/2026-12-25/doc-inkfkfyu7041115.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:10:37+08:00"
+    },
+    {
+      "title": "“内卷式”竞争、干扰市场正常秩序！国泰海通被自律调查",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfzc7021601.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:04:00+08:00"
+    },
+    {
+      "title": "突发！关键时刻，高层再度发声，大利好来了",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfkfzc7024573.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T22:00:36+08:00"
+    },
+    {
+      "title": "央视曝光“杀猪盘”新花招：骗子诱导网友投资“稳赚不赔”的“科技股”，用赃款买300多头生猪，再跨省销赃",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfkfzc7032291.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:59:56+08:00"
+    },
+    {
+      "title": "普策信用被罚125.5万元：违反信用评级业务管理规定",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfyz6437208.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:59:56+08:00"
+    },
+    {
+      "title": "邮储银行湖南省分行被罚44万元：违反账户管理规定",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfyn0846875.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:56:54+08:00"
+    },
+    {
+      "title": "潇湘支付被罚97万元：违反特约商户管理规定等",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfyn0846287.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:56:00+08:00"
+    },
+    {
+      "title": "伊朗革命卫队发言人：伊朗旨在摆脱对原油出口的依赖 目前经济占比已不足10%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7016071.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:54:56+08:00"
+    },
+    {
+      "title": "伊朗外长：美国军事存在为基础的波斯湾安全架构已被证明无效",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7015922.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:54:31+08:00"
+    },
+    {
+      "title": "8天4板、3天2板“牛股”，双双提示风险！什么情况？",
+      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfyu7024601.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:54:14+08:00"
+    },
+    {
+      "title": "湖南星沙农商银行被罚181.3万元：违反金融统计相关规定等",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfzc7015669.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:53:52+08:00"
+    },
+    {
+      "title": "湖南宜章农商银行被罚8万元：违反账户管理规定",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfyn0844221.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:52:14+08:00"
+    },
+    {
+      "title": "湖南华容农商银行被罚60.35万元：违反金融统计相关规定等",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfyz6433324.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:51:02+08:00"
+    },
+    {
+      "title": "谋划控制权变更，停牌！大连友谊控股股东拟出清持股，接盘方什么来头？",
+      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfyn0842748.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:48:56+08:00"
+    },
+    {
+      "title": "绿地控股，保壳战打响！第一大股东增持后股价却大跌近7%，第二大股东也出手了",
+      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfyn0842166.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:47:47+08:00"
+    },
+    {
+      "title": "绿电相对抗跌！绿色能源ETF华宝（562010）标的指数窄幅回落",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfkfyz6429535.shtml",
+      "source": "新浪综合6",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:44:45+08:00"
+    },
+    {
+      "title": "万辰集团信披违规，董秘被罚100万",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfkfyu7034562.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T21:30:54+08:00"
+    },
     {
       "title": "伊朗将澳大利亚海军列为“恐怖组织”",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyn0810171.shtml",
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-25T21:01:33+08:00"
-    },
-    {
-      "title": "江西龙南农商银行被罚11.84万元：违反存款准备金管理规定",
-      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfyn0808101.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:58:40+08:00"
-    },
-    {
-      "title": "浙江云和农商银行被罚138.31万元：违反金融统计管理规定等",
-      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfyu6985869.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:56:46+08:00"
     },
     {
       "title": "斥资5亿元！长鑫科技首次回购公司股份",
@@ -31,25 +241,11 @@
       "pubDate": "2026-12-25T20:54:58+08:00"
     },
     {
-      "title": "浙商银行南通分行被罚6.6万元：违反信用信息采集、提供、查询及相关管理规定",
-      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfzc6981594.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:53:19+08:00"
-    },
-    {
-      "title": "盂县汇民村镇银行被罚27.85万元：违反金融统计相关规定等",
-      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfzc6980085.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:50:53+08:00"
-    },
-    {
-      "title": "前11个月保险业实现原保险保费收入5.87万亿元 同比增长1.8%",
-      "url": "https://finance.sina.com.cn/jryx/insurance/2026-12-25/doc-inkfkfzc6974881.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:43:59+08:00"
+      "title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
+      "url": "https://www.tmtpost.com/8253575.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T20:43:44+08:00"
     },
     {
       "title": "受制裁的俄罗斯银行巨头Sberbank向所有客户开放比特币交易",
@@ -59,32 +255,18 @@
       "pubDate": "2026-12-25T20:41:05+08:00"
     },
     {
-      "title": "分散投资也失灵了！AI交易退潮重创多经理人对冲基金",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfkfyz6390708.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:38:50+08:00"
-    },
-    {
-      "title": "银行楼上的“贷款签约中心”藏骗局，新规之下约四成助贷公司消失",
-      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfyz6390829.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:37:57+08:00"
-    },
-    {
-      "title": "张剑获批担任前海联合财险财务负责人",
-      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-25/doc-inkfkfzc6969499.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:36:24+08:00"
-    },
-    {
       "title": "Ripple提前推进XRP量子安全升级",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6388056.shtml",
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-25T20:35:27+08:00"
+    },
+    {
+      "title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报",
+      "url": "https://www.tmtpost.com/8253478.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T20:35:12+08:00"
     },
     {
       "title": "Meta每年斥资超1亿美元购买新闻内容授权，用于AI产品",
@@ -94,109 +276,11 @@
       "pubDate": "2026-12-25T20:32:50+08:00"
     },
     {
-      "title": "只需998元、1188元，不仅提升借贷额度，还能月入10万元？每经记者起底“信贷陪跑”",
-      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfyz6385245.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:29:41+08:00"
-    },
-    {
-      "title": "中际旭创续创年内新低，两市超4700股飘绿｜华宝基金3A日报（2026.12.25）",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfiztf7087510.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:15:30+08:00"
-    },
-    {
-      "title": "近三个月股票型ETF净流入超万亿元，沪深300、创业板指吸金超千亿",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiztc6507015.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:15:08+08:00"
-    },
-    {
-      "title": "2027光伏怎么看！筹码出清等风来？光伏ETF（562210）基金经理丰晨成：正面催化或带来较大弹性",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfizsq0906174.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:14:26+08:00"
-    },
-    {
-      "title": "范文仲：AI降低内容制作成本，流量支出或将上升",
-      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfiztf7087024.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:13:18+08:00"
-    },
-    {
-      "title": "“预计构成重大资产重组”，天地源时隔半年后披露房地产剥离计划最新细节",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiztf7087149.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:13:17+08:00"
-    },
-    {
-      "title": "周鹏：2025年中国IP授权商品零售额近1800亿元",
-      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfizsq0905361.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:11:38+08:00"
-    },
-    {
-      "title": "于慈珂：AI正成为文化IP的内生要素，版权交易将迎来四方面变化",
-      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfizsq0906370.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:10:54+08:00"
-    },
-    {
-      "title": "理工能科及董事长等三人被出具警示函！什么情况？",
-      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfiztf7082174.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:05:51+08:00"
-    },
-    {
-      "title": "再现“村并村”，防城港防城国民村镇银行获批吸收合并东兴国民村镇银行",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-25/doc-inkfiztf7081791.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:05:25+08:00"
-    },
-    {
-      "title": "瑷尔博士的难题不是平息代言人舆情就能解决的",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfizsq0900924.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:03:51+08:00"
-    },
-    {
-      "title": "田东北部湾村镇银行获批解散 资产负债等由广西北部湾银行承继",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-25/doc-inkfiztf7080017.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:02:16+08:00"
-    },
-    {
-      "title": "10股转增15股！600340，启动重整",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfizsq0901379.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:01:55+08:00"
-    },
-    {
-      "title": "易方达基金入驻千问办公，拓展AI投资陪伴服务新场景",
-      "url": "https://finance.sina.com.cn/stock/enterprise/sale/2026-12-25/doc-inkfizsq0898248.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:01:42+08:00"
-    },
-    {
-      "title": "突发利空！精艺股份被证监会立案，股价年内“腰斩”，前三季度净利润暴跌超九成",
-      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfizsq0899076.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-25T20:01:39+08:00"
+      "title": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线",
+      "url": "https://www.tmtpost.com/8253648.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T20:29:52+08:00"
     },
     {
       "title": "寒冬加码新分子：凯莱英的产能卡位战",
@@ -204,6 +288,27 @@
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-25T20:00:00+08:00"
+    },
+    {
+      "title": "华普微IPO状态变更为注册生效",
+      "url": "https://finance.sina.com.cn/cj/article/2026-12-25/doc-inkfkfzc6961812.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T19:57:00+08:00"
+    },
+    {
+      "title": "云眼视界IPO状态变更为终止",
+      "url": "https://finance.sina.com.cn/cj/article/2026-12-25/doc-inkfkfyu6960688.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T19:48:00+08:00"
+    },
+    {
+      "title": "汉盛海装IPO状态变更为注册",
+      "url": "https://finance.sina.com.cn/cj/article/2026-12-25/doc-inkfkfzc6961802.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T19:48:00+08:00"
     },
     {
       "title": "韩国关税厅称疑似AI网络攻击致约86万人信息或泄露",
@@ -234,6 +339,13 @@
       "pubDate": "2026-12-25T19:28:50+08:00"
     },
     {
+      "title": "财达期货济南分公司被约谈：无期货交易咨询资格却编发交易建议",
+      "url": "https://finance.sina.com.cn/china/2026-12-25/doc-inkfiztc6476363.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-25T19:24:20+08:00"
+    },
+    {
       "title": "600584，通报子公司厂房失火情况",
       "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsq0869147.shtml",
       "source": "新浪综合",
@@ -248,11 +360,81 @@
       "pubDate": "2026-12-25T19:10:59+08:00"
     },
     {
+      "title": "FSD正开向全球，谁来给中国的智驾定价？",
+      "url": "https://www.tmtpost.com/8253250.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:07:10+08:00"
+    },
+    {
+      "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+      "url": "https://www.tmtpost.com/8252822.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:07:08+08:00"
+    },
+    {
+      "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+      "url": "https://www.tmtpost.com/8252005.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:07:05+08:00"
+    },
+    {
+      "title": "自免CD38，预期越来越高了",
+      "url": "https://www.tmtpost.com/8252829.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:07:02+08:00"
+    },
+    {
+      "title": "快手，把可灵送上“巨鹿之战”",
+      "url": "https://www.tmtpost.com/8252917.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:07:00+08:00"
+    },
+    {
+      "title": "压力又一次给到了姚顺雨",
+      "url": "https://www.tmtpost.com/8253215.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:06:55+08:00"
+    },
+    {
+      "title": "以妆养药，一家另类创新药企的生存实录",
+      "url": "https://www.tmtpost.com/8252931.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:06:53+08:00"
+    },
+    {
+      "title": "SK海力士掏出100亿美元，连基金名都还没公布",
+      "url": "https://www.tmtpost.com/8253269.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:06:50+08:00"
+    },
+    {
+      "title": "美光赚了472亿美元，股价却跌了",
+      "url": "https://www.tmtpost.com/8253370.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T19:06:42+08:00"
+    },
+    {
       "title": "603458，第一大股东被留置",
       "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7042899.shtml",
       "source": "新浪综合",
       "category": "热点",
       "pubDate": "2026-12-25T19:02:03+08:00"
+    },
+    {
+      "title": "关联交易未披露、年报重大遗漏：天晟新材被罚940万，保壳与治理旧账难消",
+      "url": "https://www.tmtpost.com/8253396.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T18:56:50+08:00"
     },
     {
       "title": "股价创新低！倍轻松3997万元债务逾期，实控人股份被冻结",
@@ -262,116 +444,39 @@
       "pubDate": "2026-12-25T18:56:00+08:00"
     },
     {
-      "title": "603213，主动终止上市，已获受理！",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7032309.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:53:27+08:00"
+      "title": "罗振宇走进数据中心：中国辅助驾驶的下一轮竞争，拼的是看不见的底座",
+      "url": "https://www.tmtpost.com/8252894.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T18:20:06+08:00"
     },
     {
-      "title": "贷款资金用途管控不善 五矿集团财务被罚35万 负责人遭警告",
-      "url": "https://finance.sina.com.cn/china/2026-12-25/doc-inkfiztf7038926.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:50:00+08:00"
+      "title": "不卷基模的AI公司，凭什么留在牌桌上？",
+      "url": "https://www.tmtpost.com/8253063.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T18:19:14+08:00"
     },
     {
-      "title": "黄金涨涨跌跌，普通人到底该怎么看、怎么买？",
-      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-25/doc-inkfiztf7031923.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:46:30+08:00"
+      "title": "负债60亿，“中国优衣库”破产了",
+      "url": "https://www.tmtpost.com/8252775.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T18:13:55+08:00"
     },
     {
-      "title": "全球金矿行业对社会和经济的贡献报告2026版",
-      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-25/doc-inkfiztc6445351.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:40:44+08:00"
+      "title": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”",
+      "url": "https://www.tmtpost.com/8252431.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T17:55:27+08:00"
     },
     {
-      "title": "002295，遭证监会立案",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsq0840560.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:40:38+08:00"
-    },
-    {
-      "title": "中共中央批准：张占礼同志任上海市委委员、常委",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiztf7042572.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:40:16+08:00"
-    },
-    {
-      "title": "000153及控股股东，被证监会立案",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7014006.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:32:01+08:00"
-    },
-    {
-      "title": "源达策略周报：LPR维持稳定，持续关注红利板块",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfizsw7000975.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:22:19+08:00"
-    },
-    {
-      "title": "北方导航：陈阳拟任非独立董事",
-      "url": "https://finance.sina.com.cn/china/2026-12-25/doc-inkfiztc6424221.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:10:30+08:00"
-    },
-    {
-      "title": "比格餐饮客单价高于披萨同行、自助获得感遭质疑，家族控股叠加 93% 负债率，千店扩张承压",
-      "url": "https://finance.sina.com.cn/stock/observe/2026-12-25/doc-inkfiztc6422117.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:08:08+08:00"
-    },
-    {
-      "title": "中际旭创暴跌七成背后的基金经理“众生相”",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsq0818607.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:07:09+08:00"
-    },
-    {
-      "title": "招商公路：拟向招商局慈善基金会捐赠1500万元",
-      "url": "https://finance.sina.com.cn/cj/article/2026-12-25/doc-inkfiztc6423534.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:05:00+08:00"
-    },
-    {
-      "title": "A股“零食大王”好想来母公司拟被罚230万元，董事长、副总经理因“个人原因”双双辞任",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfiztc6427922.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T18:02:09+08:00"
-    },
-    {
-      "title": "东方海洋大涨300%之后，谁还在涨？这些正在创历史新高！",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfivky7114161.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T17:49:33+08:00"
-    },
-    {
-      "title": "降本增效出实招！上期所及上期能源、郑商所、大商所、中金所，同日发布通知",
-      "url": "https://finance.sina.com.cn/money/future/2026-12-25/doc-inkfivmi7118739.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T17:45:08+08:00"
-    },
-    {
-      "title": "000153，公司及控股股东被证监会立案",
-      "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfivks0933984.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-25T17:42:58+08:00"
+      "title": "字节的2026：一个豆包，两种生意",
+      "url": "https://www.tmtpost.com/8249723.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-25T17:51:18+08:00"
     }
   ]
 }

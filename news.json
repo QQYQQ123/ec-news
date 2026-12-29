@@ -1,7 +1,168 @@
 {
-  "updatedAt": "2026-12-30T01:41:43+08:00",
-  "total": 56,
+  "updatedAt": "2026-12-30T07:02:48+08:00",
+  "total": 47,
   "news": [
+    {
+      "title": "陆金所预计全年净亏损最高达30亿美元 拟调整业务结构",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqs5320954.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T07:00:09+08:00"
+    },
+    {
+      "title": "12月30日隔夜要闻：美股收低 油价跌破90美元 金价下挫 两F-16战机机场相撞起火 俄乌31日开始新年停火",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqs5300920.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T06:30:35+08:00"
+    },
+    {
+      "title": "英国称美国空袭古巴缺乏正当性依据 呼吁缓和局势",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqs5298321.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T06:18:15+08:00"
+    },
+    {
+      "title": "特朗普去年获悉以色列情报 显示伊朗向古巴交付无人机",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1504889.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T06:17:56+08:00"
+    },
+    {
+      "title": "12月30日美股成交额前20：谷歌跌超1% 两款Gemini 4模型代码失窃",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqs5291187.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T06:04:59+08:00"
+    },
+    {
+      "title": "两架F-16战机在图森国际机场地面相撞后起火",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqu0911293.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T05:52:12+08:00"
+    },
+    {
+      "title": "大宗商品综述：油价跌破90美元 伦铝五连跌 金价下挫",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqu0908942.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T05:47:30+08:00"
+    },
+    {
+      "title": "12月30日外盘头条：美空袭古巴在联合国遭广泛批评 众议院将就AI举行听证会 谷歌称黑客窃取了两款Gemini代码",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqq9425376.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T05:31:05+08:00"
+    },
+    {
+      "title": "12月30日热门中概股多数下跌 阿里拼多多跌超1% 京东百度跌超2% B站跌超5%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1475863.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T05:21:57+08:00"
+    },
+    {
+      "title": "原油：油价在假期清淡交投中跌破90美元 霍尔木兹海峡局势成焦点",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqu0893789.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T05:18:17+08:00"
+    },
+    {
+      "title": "12月30日收盘：美股三大指数二连跌 科技股走低 长期美债收益率攀升",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1471351.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T05:11:05+08:00"
+    },
+    {
+      "title": "美国空袭古巴在联合国遭广泛批评 特朗普进一步陷入孤立",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqs5262610.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T05:06:32+08:00"
+    },
+    {
+      "title": "美国债市：美债收窄跌幅 市场对招标需求疲软反应平淡",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1468701.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T05:04:48+08:00"
+    },
+    {
+      "title": "特朗普称俄乌将交换1400名战俘 于31日开始新年停火",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvxhw1004997.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T04:21:53+08:00"
+    },
+    {
+      "title": "FBI正在调查谷歌遭受的网络攻击",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvxhw0984277.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T03:22:42+08:00"
+    },
+    {
+      "title": "涉美国大学入学考试作弊 韩国警方逮捕30人",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvxhy1564094.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T03:12:01+08:00"
+    },
+    {
+      "title": "美国众议院将举行AI听证会 马斯克、奥尔特曼等五位CEO罕见同时作证",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqw1485199.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T02:40:17+08:00"
+    },
+    {
+      "title": "Waymo无人出租车获得宾夕法尼亚州运营许可",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyy1097392.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T02:33:52+08:00"
+    },
+    {
+      "title": "谷歌称黑客窃取了两款Gemini模型代码，正与FBI合作追查攻击者",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5468756.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T02:25:15+08:00"
+    },
+    {
+      "title": "欧洲债市：多数国债下跌 呈熊市趋陡走势",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyy1088493.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T02:08:47+08:00"
+    },
+    {
+      "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5459474.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T02:03:01+08:00"
+    },
+    {
+      "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyw5456534.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T01:47:40+08:00"
+    },
+    {
+      "title": "西班牙国王提名费霍为首相候选人",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyy1079315.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-30T01:39:40+08:00"
+    },
     {
       "title": "美国众议院将就AI安全举行听证会 马斯克等五大科技公司CEO出席",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyu9583117.shtml",
@@ -38,6 +199,13 @@
       "pubDate": "2026-12-29T23:52:19+08:00"
     },
     {
+      "title": "古特雷斯谴责美国对古巴实施军事打击",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvnsw9686517.shtml",
+      "source": "新浪综合",
+      "category": "热点",
+      "pubDate": "2026-12-29T23:33:50+08:00"
+    },
+    {
       "title": "普京向古巴政府及人民表达声援 称美国动武违反国际法原则和准则",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1157150.shtml",
       "source": "新浪综合",
@@ -50,237 +218,6 @@
       "source": "钛媒体",
       "category": "科技",
       "pubDate": "2026-12-29T23:10:29+08:00"
-    },
-    {
-      "title": "哈萨克斯坦将本土挖出的比特币纳入国家加密储备",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1141843.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:53:12+08:00"
-    },
-    {
-      "title": "私募跨年配置，最新思路曝光",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-29/doc-inkfvnsw9670485.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:43:21+08:00"
-    },
-    {
-      "title": "利空！1500亿面板龙头，墨西哥工厂突发火灾，最高损失达6500万美元，扩产前夜交付承压",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvnsw9670819.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:42:34+08:00"
-    },
-    {
-      "title": "研究发现：美股企业内部人士利用信托规避赠与税，向继承人转移至少1780亿美元",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnte1713926.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:42:20+08:00"
-    },
-    {
-      "title": "华尔街一边倒看空油价 Energy Aspects警告做空交易恐非坦途",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnsy5505380.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:40:32+08:00"
-    },
-    {
-      "title": "退市！603213，2027年1月6日告别A股",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvnsy5508931.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:37:15+08:00"
-    },
-    {
-      "title": "开盘：美股震荡走弱 美债收益率上行",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1123981.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:34:23+08:00"
-    },
-    {
-      "title": "300027，等来了新“救兵” ！",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvnta1130278.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:33:12+08:00"
-    },
-    {
-      "title": "*ST华幸：控股股东及实际控制人拟发生变更",
-      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvnsy5501097.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:33:03+08:00"
-    },
-    {
-      "title": "齐鲁银行：董事葛萍任职资格获批",
-      "url": "https://finance.sina.com.cn/cj/article/2026-12-29/doc-inkfvnte1711008.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:33:00+08:00"
-    },
-    {
-      "title": "2026券业年终考｜头部券商领跑IPO承销榜：4家破百亿 行业“马太效应”加剧",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-29/doc-inkfvnsw9652935.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:31:00+08:00"
-    },
-    {
-      "title": "美国10月FHFA房价指数环比下跌0.6% 弱于预估水平",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnsy5493645.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:29:51+08:00"
-    },
-    {
-      "title": "*ST华幸：华夏控股及一致行动人持股比例被动稀释至5.89%",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-29/doc-inkfvnta1131823.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:29:00+08:00"
-    },
-    {
-      "title": "字节一年辞退345人，不少人栽在“嘴上”",
-      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvnsy5492958.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:27:13+08:00"
-    },
-    {
-      "title": "谷歌测试环境遭入侵 部分AI模型代码被窃取",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1118177.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:25:47+08:00"
-    },
-    {
-      "title": "上市首日收跌16%！港股“电解液第一股”遇冷，全球排名第四，上半年收入19.7亿元",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvnsw9651653.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:24:57+08:00"
-    },
-    {
-      "title": "中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfvnsw9655329.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:24:15+08:00"
-    },
-    {
-      "title": "港股IPO冰火两重天：曦华科技与芯天下暗盘大涨 精实测控与优艾智合暂缓上市",
-      "url": "https://finance.sina.com.cn/stock/newstock/2026-12-29/doc-inkfvnsw9649008.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:23:37+08:00"
-    },
-    {
-      "title": "Anthropic再度透支信任：私自扫描设备 重度用户不满退订",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1116679.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:22:36+08:00"
-    },
-    {
-      "title": "美国10月标普Cotality凯斯-席勒20城房价指数同比上涨2.45% 高于预估",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1115314.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:20:36+08:00"
-    },
-    {
-      "title": "688311拟易主，实控人将变更为四川省国资委！周三复牌",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvnsy5490649.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:19:13+08:00"
-    },
-    {
-      "title": "又一家咖啡品牌易主！方源资本确认控股M Stand",
-      "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-29/doc-inkfvnta1120241.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:12:06+08:00"
-    },
-    {
-      "title": "暗盘，直线飙升！暴涨107.95%！芯片股，强势来袭",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-29/doc-inkfvnsy5487661.shtml",
-      "source": "新浪综合6",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:08:04+08:00"
-    },
-    {
-      "title": "3家A股公司，提示退市风险",
-      "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkfvnsw9641612.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:06:50+08:00"
-    },
-    {
-      "title": "倒车影像系统存在软件缺陷，日产在美国召回近20万辆汽车",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhme1235383.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T22:02:13+08:00"
-    },
-    {
-      "title": "拯救华谊兄弟！黎瑞刚找来三位帮手",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhky9756834.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T21:42:00+08:00"
-    },
-    {
-      "title": "哈萨克斯坦开始将本土挖矿所得比特币纳入国家加密货币储备",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5592497.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T21:35:59+08:00"
-    },
-    {
-      "title": "中公教育打响1元保卫战：帮人“上岸”，自己却到了退市边缘",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5596615.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T21:33:54+08:00"
-    },
-    {
-      "title": "“80后”董事长被留置！公司股价同日20%涨停",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5596260.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T21:33:54+08:00"
-    },
-    {
-      "title": "上市公司1亿元基金投资“踩雷”，称投资价值明显下降！所投企业曾是AI算力赛道“明星”，涉财务造假被查",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhme1222055.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T21:33:54+08:00"
-    },
-    {
-      "title": "美国股指期货小幅走低 市场评估芯片出口限制影响及地缘政治局势",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhky9738923.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T21:24:25+08:00"
-    },
-    {
-      "title": "地缘政治担忧推动美国和欧洲国债收益率走高",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1790684.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T21:21:09+08:00"
-    },
-    {
-      "title": "英国招聘机构警告AI正吞噬就业岗位 应届毕业生受冲击尤为严重",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5583368.shtml",
-      "source": "新浪综合",
-      "category": "热点",
-      "pubDate": "2026-12-29T21:19:54+08:00"
     },
     {
       "title": "重构增长价值链，雅迪给出了穿越周期的方法论",
@@ -339,6 +276,13 @@
       "pubDate": "2026-12-29T19:31:04+08:00"
     },
     {
+      "title": "微软加入 “被遗忘的四十只”，还有哪些股票可押注2027年",
+      "url": "https://www.tmtpost.com/8256879.html",
+      "source": "钛媒体",
+      "category": "科技",
+      "pubDate": "2026-12-29T19:16:32+08:00"
+    },
+    {
       "title": "西贝第11个子品牌遇挫！贾国龙押注鲜羊店，为何仅撑了4个月？",
       "url": "https://www.tmtpost.com/8256435.html",
       "source": "钛媒体",
@@ -386,13 +330,6 @@
       "source": "钛媒体",
       "category": "科技",
       "pubDate": "2026-12-29T18:05:38+08:00"
-    },
-    {
-      "title": "字节跳动再发声：员工不得收费提供面试辅导",
-      "url": "https://www.tmtpost.com/8256726.html",
-      "source": "钛媒体",
-      "category": "科技",
-      "pubDate": "2026-12-29T18:01:30+08:00"
     }
   ]
 }
